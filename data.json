@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "gate": {
     "on": false,
     "close": 7349.16015625,
@@ -10,162 +10,51 @@
   },
   "pool": [
     {
-      "ticker": "MRNA",
-      "price": 245.66000366210938,
-      "ret12": 6.268047609680167,
-      "ret6": 2.8408381359990886,
-      "stretch50": 0.0689151439749014,
-      "above200": true,
-      "near_high": true,
-      "name": "Moderna",
-      "sector": "Health Care",
+      "ticker": "HUBB",
+      "price": 432.30999755859375,
+      "ret12": -0.04150500248623912,
+      "ret6": -0.19852057728513228,
+      "stretch50": -0.013879285606720138,
+      "above200": false,
+      "near_high": false,
+      "name": "Hubbell Incorporated",
+      "sector": "Industrials",
       "in12": true,
       "in6": true,
       "both": true,
-      "score": 3,
-      "skip": false
-    },
-    {
-      "ticker": "OKTA",
-      "price": 224.22999572753906,
-      "ret12": 1.4856445848931896,
-      "ret6": 0.9033189064961695,
-      "stretch50": 0.10613911754057082,
-      "above200": true,
-      "near_high": true,
-      "name": "Okta, Inc.",
-      "sector": "Information Technology",
-      "in12": false,
-      "in6": true,
-      "both": false,
-      "score": 2,
-      "skip": false
-    },
-    {
-      "ticker": "CRL",
-      "price": 350.07000732421875,
-      "ret12": 0.7764640802866603,
-      "ret6": 0.8922703098606419,
-      "stretch50": 0.03990663163630592,
-      "above200": true,
-      "near_high": true,
-      "name": "Charles River Laboratories",
-      "sector": "Health Care",
-      "in12": false,
-      "in6": true,
-      "both": false,
-      "score": 2,
-      "skip": false
-    },
-    {
-      "ticker": "SNDK",
-      "price": 91.8499984741211,
-      "ret12": 2.092462379131684,
-      "ret6": -0.6636686175567141,
-      "stretch50": -0.2286371000182107,
-      "above200": false,
-      "near_high": false,
-      "name": "Sandisk",
-      "sector": "Information Technology",
-      "in12": true,
-      "in6": false,
-      "both": false,
-      "score": 0,
-      "skip": true
-    },
-    {
-      "ticker": "MU",
-      "price": 800.0,
-      "ret12": 2.008423434129397,
-      "ret6": -0.2945264006830831,
-      "stretch50": 0.016175735809243807,
-      "above200": false,
-      "near_high": false,
-      "name": "Micron Technology",
-      "sector": "Information Technology",
-      "in12": true,
-      "in6": false,
-      "both": false,
-      "score": 0,
+      "score": 1,
       "skip": true
     }
   ],
   "top12": [
     {
-      "ticker": "MRNA",
-      "price": 245.66000366210938,
-      "ret12": 6.268047609680167,
-      "ret6": 2.8408381359990886,
-      "stretch50": 0.0689151439749014,
-      "above200": true,
-      "near_high": true,
-      "name": "Moderna",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "SNDK",
-      "price": 91.8499984741211,
-      "ret12": 2.092462379131684,
-      "ret6": -0.6636686175567141,
-      "stretch50": -0.2286371000182107,
+      "ticker": "HUBB",
+      "price": 432.30999755859375,
+      "ret12": -0.04150500248623912,
+      "ret6": -0.19852057728513228,
+      "stretch50": -0.013879285606720138,
       "above200": false,
       "near_high": false,
-      "name": "Sandisk",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "MU",
-      "price": 800.0,
-      "ret12": 2.008423434129397,
-      "ret6": -0.2945264006830831,
-      "stretch50": 0.016175735809243807,
-      "above200": false,
-      "near_high": false,
-      "name": "Micron Technology",
-      "sector": "Information Technology"
+      "name": "Hubbell Incorporated",
+      "sector": "Industrials"
     }
   ],
   "top6": [
     {
-      "ticker": "MRNA",
-      "price": 245.66000366210938,
-      "ret12": 6.268047609680167,
-      "ret6": 2.8408381359990886,
-      "stretch50": 0.0689151439749014,
-      "above200": true,
-      "near_high": true,
-      "name": "Moderna",
-      "sector": "Health Care"
-    },
-    {
-      "ticker": "OKTA",
-      "price": 224.22999572753906,
-      "ret12": 1.4856445848931896,
-      "ret6": 0.9033189064961695,
-      "stretch50": 0.10613911754057082,
-      "above200": true,
-      "near_high": true,
-      "name": "Okta, Inc.",
-      "sector": "Information Technology"
-    },
-    {
-      "ticker": "CRL",
-      "price": 350.07000732421875,
-      "ret12": 0.7764640802866603,
-      "ret6": 0.8922703098606419,
-      "stretch50": 0.03990663163630592,
-      "above200": true,
-      "near_high": true,
-      "name": "Charles River Laboratories",
-      "sector": "Health Care"
+      "ticker": "HUBB",
+      "price": 432.30999755859375,
+      "ret12": -0.04150500248623912,
+      "ret6": -0.19852057728513228,
+      "stretch50": -0.013879285606720138,
+      "above200": false,
+      "near_high": false,
+      "name": "Hubbell Incorporated",
+      "sector": "Industrials"
     }
   ],
-  "buys": [
-    "MRNA",
-    "OKTA"
-  ],
+  "buys": [],
   "stars": {
-    "asof": "2026-12-21",
+    "asof": "2026-12-22",
     "reviewed": "2026-11-11",
     "missing": [],
     "sp6": -0.020187761519486647,
@@ -187,7 +76,7 @@
             "vs50": -0.028833497204457048,
             "above200": true,
             "dd": -0.08938692711941465,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "VKTX",
@@ -197,7 +86,7 @@
             "vs50": -0.0580114162189046,
             "above200": false,
             "dd": -0.3346783770233718,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "NVO",
@@ -207,7 +96,7 @@
             "vs50": -0.04570317828634307,
             "above200": false,
             "dd": -0.4038762165906181,
-            "bars": 315
+            "bars": 314
           }
         ]
       },
@@ -228,7 +117,7 @@
             "vs50": 0.010527200435292539,
             "above200": false,
             "dd": -0.30019747615786585,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "VRT",
@@ -238,7 +127,7 @@
             "vs50": -0.015374047472447416,
             "above200": false,
             "dd": -0.4814873983082021,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "ETN",
@@ -248,7 +137,7 @@
             "vs50": -0.04801714578293326,
             "above200": false,
             "dd": -0.26724059742957273,
-            "bars": 315
+            "bars": 314
           }
         ]
       },
@@ -269,7 +158,7 @@
             "vs50": 0.19148242290349193,
             "above200": true,
             "dd": -0.16981954344228545,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "MRVL",
@@ -279,7 +168,7 @@
             "vs50": -0.0154167245089053,
             "above200": false,
             "dd": -0.44727112490980137,
-            "bars": 315
+            "bars": 314
           }
         ]
       },
@@ -300,7 +189,7 @@
             "vs50": -0.06590757511516676,
             "above200": false,
             "dd": -0.5299741008999101,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "TSLA",
@@ -310,7 +199,7 @@
             "vs50": 0.025556426808060584,
             "above200": true,
             "dd": -0.19886235806404173,
-            "bars": 315
+            "bars": 314
           }
         ]
       },
@@ -341,7 +230,7 @@
             "vs50": -0.0035299314213965705,
             "above200": false,
             "dd": -0.7533247972469287,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "RDW",
@@ -351,7 +240,7 @@
             "vs50": -0.08036675423238371,
             "above200": false,
             "dd": -0.7366795261733526,
-            "bars": 315
+            "bars": 314
           },
           {
             "ticker": "FLY",
@@ -361,7 +250,7 @@
             "vs50": 0.11720839414612105,
             "above200": false,
             "dd": -0.6237034748511824,
-            "bars": 315
+            "bars": 314
           }
         ]
       }
